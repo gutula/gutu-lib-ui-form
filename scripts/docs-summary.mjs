@@ -3,6 +3,7 @@ const summary = {
   "repoName": "gutu-lib-ui-form",
   "packageId": "ui-form",
   "displayName": "UI Form",
+  "packageCount": 1,
   "group": "UI Foundation",
   "maturity": "Hardened",
   "description": "React Hook Form wrapper APIs.",

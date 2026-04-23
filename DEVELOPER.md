@@ -35,6 +35,7 @@ Provides reusable form components and interaction primitives that pair typed for
 | Package ID | `ui-form` |
 | Display Name | UI Form |
 | Import Name | `@platform/ui-form` |
+| Canonical Namespace Target | `@gutu/ui-form` |
 | Version | `0.1.0` |
 | UI Surface | Headless typed exports |
 | Consumption Model | Imports + typed helpers |
@@ -48,6 +49,7 @@ Provides reusable form components and interaction primitives that pair typed for
 | Dev Dependencies | None |
 | React Runtime | No |
 | Workspace Scoped | No |
+| Legacy Compatibility IDs | `@platform/ui-form` |
 
 ### Dependency interpretation
 
